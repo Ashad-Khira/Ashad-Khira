@@ -20,7 +20,7 @@ I build backend services, web scraping systems, and automation pipelines in Pyth
 
 ## 🚀 Featured project
 
-**UniDataHub** — a unified data platform where users run live scraping jobs and access ready-made datasets.
+**UniDataHub** - a unified data platform where users run live scraping jobs and access ready-made datasets.
 Built with Python, Flask, MongoDB, and AWS (Lambda, S3, DynamoDB), with a credit system and secure result storage.
 👉 [UniDataHub](https://staging-unidatahub.coderaim.com/)
 
